@@ -16,7 +16,8 @@ Pasos para crear un proyecto en **Netbeans**
 10. Le va poner el nombre que usted desee
 ![image](https://github.com/user-attachments/assets/72b2202f-8a24-4a61-b650-084eccfff0db)
 11. Va dar clic en **Finish**
-12. Automáticamente le va a salir una barra cargando. ## Se encuentra en la parte inferior izquierda
+12. Automáticamente le va a salir una barra cargando. **Se encuentra en la parte inferior izquierda**
 ![image](https://github.com/user-attachments/assets/a7d16f11-9b65-4bb3-a806-3a1f367ec0c5)
+
 
 
